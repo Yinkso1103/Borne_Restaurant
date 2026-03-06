@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="Borne_Restaurant_Complete.VeilleWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:Borne_Restaurant_Complete.ViewModels"
+        Title="Borne Restaurant"
+        WindowState="Maximized"
+        WindowStyle="None"
+        Cursor="None">
+
+    <!-- Bouton transparent qui couvre toute la fenêtre pour capturer les clics -->
+    <Button Command="{Binding DemarrerCommand}"
+            CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Window}}"
+            Background="Transparent"
+            BorderThickness="0"
+            Cursor="None">
+        <Button.Template>
+            <ControlTemplate TargetType="Button">
+                <Grid>
+                    <!-- Image de fond -->
+                    <Grid.Background>
+                        <ImageBrush ImageSource="/assets/factorys_page2.jpg" 
+                                    Stretch="UniformToFill"
+                                    Opacity="0.7"/>
+                    </Grid.Background>
+
+                    <!-- Overlay sombre pour améliorer la lisibilité du texte -->
+                    <Grid Background="#AA000000"/>
+
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <!-- Titre principal -->
+                        <TextBlock Text="Bienvenue au Restaurant Factory's"
+                                   FontSize="72"
+                                   FontWeight="Bold"
+                                   Foreground="White"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,0,0,40"
+                                   TextAlignment="Center"/>
+
+                        <!-- Sous-titre -->
+                        <TextBlock Text="Découvrez nos spécialités"
+                                   FontSize="48"
+                                   Foreground="#FFFFD700"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,0,0,60"
+                                   TextAlignment="Center"/>
+
+                        <!-- Message d'action -->
+                        <TextBlock Text="✋ Touchez l'écran pour commencer"
+                                   FontSize="36"
+                                   Foreground="#FF00D4FF"
+                                   HorizontalAlignment="Center"
+                                   FontWeight="SemiBold"/>
+                    </StackPanel>
+                </Grid>
+            </ControlTemplate>
+        </Button.Template>
+    </Button>
+</Window>

@@ -1,0 +1,144 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="assets\factorys_page.jpg" />
+    <None Remove="assets\factorys_page2.jpg" />
+    <None Remove="assets\factorys_page_1.jpg" />
+    <None Remove="assets\produits\bacon-burger.png" />
+    <None Remove="assets\produits\brownie.png" />
+    <None Remove="assets\produits\cheese-burger.png" />
+    <None Remove="assets\produits\cheesecake.png" />
+    <None Remove="assets\produits\chicken-burger.png" />
+    <None Remove="assets\produits\chicken-wings.png" />
+    <None Remove="assets\produits\coca.png" />
+    <None Remove="assets\produits\curry-vert.png" />
+    <None Remove="assets\produits\double-burger.png" />
+    <None Remove="assets\produits\eau.png" />
+    <None Remove="assets\produits\fanta.png" />
+    <None Remove="assets\produits\frites.png" />
+    <None Remove="assets\produits\glace-vanille.png" />
+    <None Remove="assets\produits\hot-dog.png" />
+    <None Remove="assets\produits\mac-cheese.png" />
+    <None Remove="assets\produits\menu-burger.png" />
+    <None Remove="assets\produits\menu-chicken.png" />
+    <None Remove="assets\produits\menu-kids.png" />
+    <None Remove="assets\produits\menu-tacos.png" />
+    <None Remove="assets\produits\menu-vege.png" />
+    <None Remove="assets\produits\mousse-chocolat.png" />
+    <None Remove="assets\produits\mozzarella-sticks.png" />
+    <None Remove="assets\produits\nachos.png" />
+    <None Remove="assets\produits\nuggets.png" />
+    <None Remove="assets\produits\onion-rings.png" />
+    <None Remove="assets\produits\pad-thai.png" />
+    <None Remove="assets\produits\ribs-bbq.png" />
+    <None Remove="assets\produits\rouleaux-printemps.png" />
+    <None Remove="assets\produits\salade-cesar.png" />
+    <None Remove="assets\produits\salade-papaye.png" />
+    <None Remove="assets\produits\sandwich-jambon.png" />
+    <None Remove="assets\produits\sandwich-poulet.png" />
+    <None Remove="assets\produits\sandwich-steak.png" />
+    <None Remove="assets\produits\sandwich-thon.png" />
+    <None Remove="assets\produits\sandwich-vege.png" />
+    <None Remove="assets\produits\sprite.png" />
+    <None Remove="assets\produits\the-glace.png" />
+    <None Remove="assets\produits\tiramisu.png" />
+    <None Remove="assets\produits\tom-yum.png" />
+    <None Remove="assets\produits\veggie-burger.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="assets\produits\bacon-burger.png" />
+    <Resource Include="assets\produits\brownie.png" />
+    <Resource Include="assets\produits\cheese-burger.png" />
+    <Resource Include="assets\produits\cheesecake.png" />
+    <Resource Include="assets\produits\chicken-burger.png" />
+    <Resource Include="assets\produits\coca.png" />
+    <Resource Include="assets\produits\double-burger.png" />
+    <Resource Include="assets\produits\eau.png" />
+    <Resource Include="assets\produits\fanta.png" />
+    <Resource Include="assets\produits\frites.png" />
+    <Resource Include="assets\produits\glace-vanille.png" />
+    <Resource Include="assets\produits\menu-burger.png" />
+    <Resource Include="assets\produits\menu-chicken.png" />
+    <Resource Include="assets\produits\menu-kids.png" />
+    <Resource Include="assets\produits\menu-tacos.png" />
+    <Resource Include="assets\produits\menu-vege.png" />
+    <Resource Include="assets\produits\mousse-chocolat.png" />
+    <Resource Include="assets\produits\mozzarella-sticks.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="assets\produits\nachos.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="assets\factorys_page.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\factorys_page2.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\factorys_page_1.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\chicken-wings.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\curry-vert.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\hot-dog.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\mac-cheese.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\nuggets.png" />
+    <Resource Include="assets\produits\onion-rings.png" />
+    <Resource Include="assets\produits\pad-thai.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\ribs-bbq.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\rouleaux-printemps.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\salade-cesar.png" />
+    <Resource Include="assets\produits\salade-papaye.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\sandwich-jambon.png" />
+    <Resource Include="assets\produits\sandwich-poulet.png" />
+    <Resource Include="assets\produits\sandwich-steak.png" />
+    <Resource Include="assets\produits\sandwich-thon.png" />
+    <Resource Include="assets\produits\sandwich-vege.png" />
+    <Resource Include="assets\produits\sprite.png" />
+    <Resource Include="assets\produits\the-glace.png" />
+    <Resource Include="assets\produits\tiramisu.png" />
+    <Resource Include="assets\produits\tom-yum.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\produits\veggie-burger.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="assets\categories\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.1.0" />
+    <PackageReference Include="MySql.Data" Version="9.6.0" />
+  </ItemGroup>
+
+</Project>
