@@ -15,7 +15,7 @@ namespace Borne_Restaurant_Complete.ViewModels
 
         // Connexion base caisse
         private readonly string _connexionCaisse =
-            "server=localhost;database=caisse;user=root;password=;port=3306;";
+        "server=localhost;database=restaurantdb;user=root;password=;port=3306;";
 
         // ── Propriétés observables ─────────────────────────────────────
         private string _montantTexte;

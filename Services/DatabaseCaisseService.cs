@@ -7,9 +7,10 @@ namespace Borne_Restaurant_Complete.Services
 {
     public class DatabaseCaisseService
     {
-        // Chaîne de connexion vers la BASE CAISSE (pas restaurantdb !)
+        // Chaîne de connexion vers la BASE CAISSE 
         private readonly string _cs =
-            "server=localhost;database=caisse;user=root;password=;port=3306;";
+        "server=localhost;database=restaurantdb;user=root;password=;port=3306;";
+
 
         /// <summary>
         /// Renvoie une connexion MySql prête à être ouverte (non encore ouverte)
